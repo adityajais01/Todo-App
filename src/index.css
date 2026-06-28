@@ -1,0 +1,203 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  /* Premium dark neon gradient background */
+  background: radial-gradient(circle at 50% 50%, #1e1936 0%, #0f0c1b 100%);
+  color: #f0edf5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* ─── 2. MAIN CARD CONTAINER (HIGH-END GLASSMORPHISM) ─── */
+.box1 {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 460px;
+  background: rgba(255, 255, 255, 0.03); 
+  backdrop-filter: blur(16px); 
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08); 
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+  border-radius: 24px;
+  padding: 35px 25px;
+}
+
+h1 {
+  margin-bottom: 10px;
+  font-size: 2.2rem;
+  font-weight: 600;
+  text-align: center;
+  background: linear-gradient(135deg, #ffffff 0%, #a29bfe 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ─── 3. TASK COUNTERS SECTION ─── */
+.box1 p {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.6);
+  text-align: center;
+  margin-bottom: 5px;
+  font-weight: 400;
+}
+
+/* Adding distinct styling and spacing for the last counter */
+.box1 p:last-of-type {
+  margin-bottom: 25px;
+  color: #a29bfe; 
+}
+
+/* ─── 4. INPUT AND BUTTON WRAPPER ─── */
+.box {
+  display: flex;
+  width: 100%;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 14px 18px;
+  font-size: 0.95rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  color: white;
+  outline: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Neon glow effect on input focus */
+input[type="text"]:focus {
+  border-color: #a29bfe;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 15px rgba(162, 155, 254, 0.2);
+}
+
+.box button {
+  padding: 14px 22px;
+  font-size: 0.95rem;
+  background: #ffffff;
+  color: #0f0c1b;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+}
+
+.box button:hover {
+  background: #a29bfe;
+  color: white;
+  box-shadow: 0 4px 20px rgba(162, 155, 254, 0.4);
+  transform: translateY(-2px);
+}
+
+/* ─── 5. TASK LIST CONTAINER & SCROLLBAR ─── */
+ul {
+  list-style: none;
+  width: 100%;
+  padding: 0;
+  max-height: 280px; 
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+/* Custom scrollbar styling for a cleaner look */
+ul::-webkit-scrollbar {
+  width: 4px;
+}
+ul::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+li {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.3s ease;
+}
+
+li:hover {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* ─── 6. CUSTOM STYLISH CHECKBOX ─── */
+input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 6px;
+  cursor: pointer;
+  display: grid;
+  place-content: center;
+  transition: all 0.2s ease;
+  flex-shrink: 0; /* Prevents checkbox from shrinking on long text */
+}
+
+input[type="checkbox"]:checked {
+  background: #a29bfe;
+  border-color: #a29bfe;
+}
+
+/* Checkmark character rendering */
+input[type="checkbox"]::before {
+  content: "✓";
+  font-size: 12px;
+  color: white;
+  transform: scale(0);
+  transition: transform 0.1s ease-in-out;
+  font-weight: bold;
+}
+
+input[type="checkbox"]:checked::before {
+  transform: scale(1);
+}
+
+/* ─── 7. TASK TEXT (SPAN) ─── */
+span {
+  font-size: 0.95rem;
+  color: #e2dfeb;
+  transition: all 0.3s ease;
+  word-break: break-all; /* Handles extremely long words gracefully */
+}
+
+/* ─── 8. INDIVIDUAL DELETE BUTTON ─── */
+li button {
+  padding: 8px 14px;
+  font-size: 0.8rem;
+  background: rgba(255, 107, 107, 0.1);
+  color: #ff6b6b;
+  border: 1px solid rgba(255, 107, 107, 0.2);
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  margin-left: auto; /* Aligns the delete button perfectly to the right */
+}
+
+li button:hover {
+  background: #ff6b6b;
+  color: white;
+  box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+}
