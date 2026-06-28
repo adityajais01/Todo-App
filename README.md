@@ -1,16 +1,30 @@
-# React + Vite
+# Todo-App
+# Advanced Glassmorphic ToDo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An elegant, modern, and high-performance Task Tracker web application built using **React.js**. This project features an immersive **Glassmorphism UI** with real-time state updates, data filtering, and live task analytics.
 
-Currently, two official plugins are available:
+## Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+*   **Immersive Glassmorphism UI:** Built with modern CSS properties like `backdrop-filter` and rich neon gradients for a premium dark-mode experience.
+*   **Complete CRUD Functionality:** Seamlessly add, track, and delete tasks instantly.
+*   **Real-time Analytics (Derived State):** Displays live counters for *Total Tasks* and *Completed Tasks* using efficient React rendering without redundant states.
+*   **Custom Interactive Checkboxes:** Styled custom checkboxes that trigger a visual `line-through` strike on completed tasks.
+*   **Fully Responsive & Accessible:** Crafted with CSS Flexbox, Grid, and fluid layouts to ensure pixel-perfect display across all devices.
 
-## React Compiler
+## Tech Stack Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+*   **Frontend Library:** React.js (Functional Components & Hooks)
+*   **State Management:** React `useState`
+*   **Styling & UI:** Modern Vanilla CSS3 (Custom Glassmorphism, CSS Variables, Animations)
+*   **Font Family:** Poppins & Segoe UI
 
-## Expanding the ESLint configuration
+## What I Learned From This Project
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+*   How to efficiently manage complex states using **Array of Objects** in React.
+*   The difference between explicit states and **Derived States** (`task.length`) to prevent infinite re-renders.
+*   Immutability in React state updates using the JavaScript **Spread Operator (`...`)**.
+*   Data manipulation using advanced array methods like `.map()` and `.filter()`.
+
+---
+*Developed by a passionate frontend engineer looking to build scalable and beautiful web experiences.*
+
